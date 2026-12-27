@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=ONDE Studio
+Comment=Lecteur de musique avec égaliseur
+Exec=onde-studio %F
+Icon=audio-x-generic
+Categories=AudioVideo;Audio;Player;
+MimeType=audio/mpeg;audio/flac;audio/ogg;audio/x-wav;audio/mp4;audio/x-opus+ogg;
+Terminal=false

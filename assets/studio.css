@@ -1,0 +1,20 @@
+#onde, #onde treeview, #onde entry, #onde button {background:#111214; color:#f7f7fa; font: 12pt Sans; border:0; box-shadow:none; text-shadow:none;}
+#onde label { color:#f7f7fa; }
+#onde #nav {padding:14px 26px; border-bottom:1px solid #37393d;}
+#onde #side {padding:22px 18px 8px; border-left:1px solid #37393d;}
+#onde #title {font-size:29pt;font-weight:bold;}
+#onde #heading {font-size:19pt;font-weight:bold;}
+#onde #artist {font-size:16pt;}
+#onde #brand, #onde #star {color:#82ffc1;font-weight:bold;font-size:18pt;}
+#onde #time {font-size:10pt;}
+#onde #accent,#onde #status {color:#82ffc1;font-size:10pt;}
+#onde #status {padding:3px 20px;}
+#onde entry,#onde combobox button {border:1px solid #484a51;border-radius:9px;padding:6px 10px;}
+#onde button {border-radius:8px;padding:7px 12px;}
+#onde button:hover,#onde button:checked,#onde treeview:selected,#onde treeview:hover {background:#234338;}
+#onde #play {background:#82ffc1;color:#101411;border-radius:36px;}
+#onde #play:hover {background:#aeffdb;}
+#onde scale trough {background:#414448;min-width:4px;min-height:4px;border:none;}
+#onde scale highlight {background:#82ffc1;}
+#onde scale slider {background:#fff;border:0;min-width:15px;min-height:15px;}
+#onde separator {background:#414448;}
